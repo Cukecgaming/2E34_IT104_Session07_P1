@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: 'Sarabun', Arial, sans-serif;
+  line-height: 1.5;
+  color: #26302a;
+  background-color: #f8faf5;
+}
+
+.banner {
+  height: 25vh;
+  background-color: #2f6b3f;
+}
+
+.shop-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.flyer {
+  width: 80%;
+  font-size: 1.125rem;
+}
+
+.flyer h1 {
+  font-size: 2em;
+  color: #2f6b3f;
+}
+
+.deal {
+  width: 50%;
+  font-size: 1.25em;
+}
+
+.deal strong {
+  font-size: 1.2em;
+  color: #a33a1a;
+}
+
+.note {
+  width: 20em;
+  font-size: 0.875rem;
+  background-color: #fff3d6;
+}
+
+.aisle li {
+  font-size: 1.1em;
+}
+
+footer {
+  font-size: 13px;
+  color: #4d5750;
+}
